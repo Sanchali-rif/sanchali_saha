@@ -15,5 +15,5 @@ export const skillGroups: SkillGroup[] = [
   { number: '03', title: 'Programming Languages', skills: [{ name: 'C' }, { name: 'Java' }, { name: 'Python', core: true }] },
   { number: '04', title: 'Database Management', skills: [{ name: 'MySQL' }, { name: 'MongoDB' }] },
   { number: '05', title: 'AI & Machine Learning', skills: [{ name: 'NumPy' }, { name: 'Pandas' }, { name: 'Matplotlib' }, { name: 'Seaborn' }, { name: 'Scikit-learn' }] },
-  { number: '06', title: 'Tools & Workflow', skills: [{ name: 'Git' }, { name: 'GitHub' }, { name: 'Postman' }, { name: 'Figma' }, { name: 'Canva' }] },
+  { number: '06', title: 'Tools & Workflow', skills: [{ name: 'Git' }, { name: 'GitHub' }, { name: 'Postman' }, { name: 'Jupyter Notebook' }, { name: 'Figma' }, { name: 'Canva' }] },
 ]
