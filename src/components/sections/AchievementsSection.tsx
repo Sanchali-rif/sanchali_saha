@@ -6,10 +6,22 @@ const achievements = [
     description: 'Built a civic issue reporting web app that helps citizens report potholes, garbage, broken streetlights, and other local problems, visualizing them on a city map for easier tracking and resolution.',
   },
   {
+    role: 'Web Co-Lead',
+    title: 'GDG on Campus RCCIIT',
+    organization: 'Community · 2026',
+    description: 'Co-leading web initiatives and supporting the development of technical projects and community programs.',
+  },
+  {
     role: 'Graphics Associate',
     title: 'GDG on Campus RCCIIT',
     organization: 'Community · 2025–26',
     description: 'Designed graphics and visual content for events, social media campaigns, and community engagement initiatives.',
+  },
+  {
+    role: 'Graphics Co-Lead',
+    title: 'RCCTechZ',
+    organization: 'Community',
+    description: 'Co-leading graphics and visual design initiatives for the RCCTechZ community.',
   },
   {
     role: 'Social Media Manager',
